@@ -36,8 +36,9 @@ Nom complet : **Garda Von Konne** (dite **Gardakonne** / **Garda**) — **femme*
 - Prélève le **[[Tentacule du Far Dweller]]** (trophée, ~10 pieds, fixé à sa ceinture).
 - Porte une **[[Lanternes de l'Enfer|Lanterne de l'Enfer]]** et la **marque au fer rouge** du [[Pacte des âmes (He Who Laughs Last)|pacte]].
 - Remporte un **duel caspien** proposé par [[Jupiter Jones]] dans les rues de Drakkenheim (02/11/2026) : elle tue son troll de glace, puis vole la mise à mort de celui de Jupiter. Prend **Mounted Combatant** au niveau 12 et ajoute une **tête de troll glacé** à ses trophées.
+- Le **23/11/2026**, au combat de la crypte du [[Saint Selina's Monastery]], elle est mise à 1 PV, refuse de mourir grâce à ***Relentless Endurance*** et porte un dernier coup en réaction avant de s'effondrer, inconsciente ([[Séance 2026-11-23 — La chute des anges et le casque de Saint Virtuvio]]).
 
 ## Lié à
 - [[Olum]] (oncle) · [[Caspia]] · [[The Queen of Thieves]]
 - [[Javelin of Lightning]] · [[Tentacule du Far Dweller]] · [[Kingsmoot]]
-- Séance : [[Séance 2025-12-27 — Manoir et Smithy on the Scar]] · [[Séance 2026-11-02 — Le duel caspien et le plan contre le Falling Fire]]
+- Séances : [[Séance 2025-12-27 — Manoir et Smithy on the Scar]] · [[Séance 2026-11-02 — Le duel caspien et le plan contre le Falling Fire]] · [[Séance 2026-11-23 — La chute des anges et le casque de Saint Virtuvio]]

@@ -9,7 +9,7 @@ aliases:
 ---
 # 📖 Séances
 
-Résumés séance par séance, du **24/03 (2025)** au **16/11/2026**.
+Résumés séance par séance, du **24/03 (2025)** au **23/11/2026**.
 Les séances se déroulaient de façon quasi hebdomadaire ; le journal utilise le format `JJ/MM`.
 
 | Fichier | Date | Résumé |
@@ -75,6 +75,7 @@ Les séances se déroulaient de façon quasi hebdomadaire ; le journal utilise l
 | [[Séance 2026-10-19 — Spectres et apprentis contaminés]] | 2026-10-19 | Dans l'Inscrutable Tower, les Hazebreakers éliminent des spectres et affrontent des apprentis contaminés, avant de revenir dans les rues de Drakkenheim en direction de la Garrison. |
 | [[Séance 2026-11-02 — Le duel caspien et le plan contre le Falling Fire]] | 2026-11-02 | Dans les rues de Drakkenheim, Gardakonne remporte un duel caspien contre Jupiter Jones en tuant un troll de glace, puis le groupe rentre à la Garrison, passe au niveau 12 et part en reconnaissance vers Saint Selina's Monastery. |
 | [[Séance 2026-11-16 — Saint Selina, la crypte et les anges gardiens]] | 2026-11-16 | Les Hazebreakers remontent la Drann River en Water Walk, escaladent la falaise de Saint Selina's Monastery et infiltrent la chapelle puis la crypte ; deux anges gardiens les interpellent, le Mind Sliver porte mais le Banishment échoue et l'initiative est renvoyée à la séance suivante. |
+| [[Séance 2026-11-23 — La chute des anges et le casque de Saint Virtuvio]] | 2026-11-23 | Reprise de l'initiative devant la crypte de Saint Selina où les Hazebreakers bannissent deux anges (retournés à la lumière) : l'ange hostile, décapité par Olum, et Sainte Lana, l'ange amical venue se joindre au combat. Ils découvrent le délirium doré et le casque de Saint Virtuvio, que Kanye s'attune après avoir cédé son Chancellor's Crest à Mike ; ils renoncent à ouvrir le sarcophage, puis se téléportent vers la Garrison — Olum et Mike sonnés jusqu'au repos long, et le familier laissé seul sur place. |
 
 ## Séances individuelles
 
@@ -139,3 +140,4 @@ Les séances se déroulaient de façon quasi hebdomadaire ; le journal utilise l
 - [[Séance 2026-10-19 — Spectres et apprentis contaminés]]
 - [[Séance 2026-11-02 — Le duel caspien et le plan contre le Falling Fire]]
 - [[Séance 2026-11-16 — Saint Selina, la crypte et les anges gardiens]]
+- [[Séance 2026-11-23 — La chute des anges et le casque de Saint Virtuvio]]

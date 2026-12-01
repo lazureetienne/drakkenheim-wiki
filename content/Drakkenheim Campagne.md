@@ -6,14 +6,14 @@ tags:
 aliases:
   - Campagne Drakkenheim
   - Drakkenheim (campagne)
-date_maj: 2026-11-16
+date_maj: 2026-11-23
 ---
 # 🎲 Campagne Drakkenheim
 
 > [!info] À propos
 > Notes de **joueur** pour la campagne *Dungeons & Dragons* située à **Drakkenheim**.
 > Groupe : **[[Les Hazebreakers]]**.
-> Dernière séance consignée : **16/11/2026**.
+> Dernière séance consignée : **23/11/2026**.
 > Notes brutes d'origine (import OneNote) : Journal brut (OneNote).
 
 > [!warning] Conventions
@@ -56,6 +56,7 @@ date_maj: 2026-11-16
 - **Nouvelle entité** : **[[The Whispered Promise]]** (lumière mauve) a confié à **[[Olum]]** la **[[Promised Greataxe]]** — la transformation d'**[[Olyss]]** — à l'[[Inscrutable Tower]] (07/09/2026).
 - **Nexus réactivé (02/11/2026)** : la mission dans l'[[Inscrutable Tower]] est accomplie ; le groupe passe **niveau 12**. Un Archmage muni de l'[[Inscrutable Staff]] pourrait restaurer la tour et son téléporteur, et l'Académie envisage une **base au cœur de la ville**, avec une culture d'[[Eldritch Lily|Eldritch Lilies]] près de [[Queen's Park Garden]]. L'Académie pousse à affaiblir le **Falling Fire** ; le groupe part en reconnaissance vers [[Saint Selina's Monastery]] par la **rivière**, pas par une porte — une frappe contre [[Lucretia Mathias]] étant envisagée ; **rien ne s'est finalement produit à [[Temple Gate]]** (voir [[Séance 2026-11-02 — Le duel caspien et le plan contre le Falling Fire]]).
 - **Infiltration du monastère (16/11/2026)** : le groupe remonte la **Drann River** en *Water Walk* jusqu'à **[[Saint Selina's Monastery]]** ; le **[[Chancellor's Crest]]** repousse le dragon de bronze de la tour. Après l'escalade de la falaise et l'entrée par le vitrail brisé, les Hazebreakers trouvent **7 chips et 3 fragments de [[Delirium|délirium]]** dans la forge, puis parlementent avec deux **anges gardiens** de la crypte, dont **[[Sainte Lana]]**. Le ***Mind Sliver*** de [[Mike]] fonctionne mais le ***Banishment*** de [[Kanye]] échoue : l'ange dégaine son arme et l'**initiative est renvoyée à la prochaine séance** ([[Séance 2026-11-16 — Saint Selina, la crypte et les anges gardiens]]).
+- **Chute des anges et casque de Saint Virtuvio (23/11/2026)** : les deux anges sont **bannis de ce plan, retournés à la lumière** (l'ange hostile décapité par [[Olum]], et [[Sainte Lana]]). Dans la crypte, le groupe trouve le **[[Helm of St Virtuvio]]**, que [[Kanye]] s'attune après avoir cédé son [[Chancellor's Crest]] à [[Mike]] (qui donne son *Periapt of Wound Closure* à [[Olum]]) ; il pille le **délirium doré** mais **renonce à ouvrir le sarcophage**. Le [[Scroll of Teleport]] de [[Salazar]] ramène trois membres à la Garrison ; [[Olum]] et [[Mike]] sont **incapacités jusqu'au repos long** (prévu avant la prochaine séance) et le familier **Hawk Tuah** reste seul dans la crypte. [[The Whispered Promise]] parle à Olum via sa hache ([[Séance 2026-11-23 — La chute des anges et le casque de Saint Virtuvio]]).
 
 ---
 
@@ -132,6 +133,7 @@ date_maj: 2026-11-16
 ### Dernières séances
 | Fichier | Date | Résumé |
 | --- | --- | --- |
+| [[Séance 2026-11-23 — La chute des anges et le casque de Saint Virtuvio]] | 2026-11-23 | Reprise de l'initiative devant la crypte de Saint Selina où les Hazebreakers bannissent deux anges (retournés à la lumière) : l'ange hostile, décapité par Olum, et Sainte Lana, l'ange amical venue se joindre au combat. Ils découvrent le délirium doré et le casque de Saint Virtuvio, que Kanye s'attune après avoir cédé son Chancellor's Crest à Mike ; ils renoncent à ouvrir le sarcophage, puis se téléportent vers la Garrison — Olum et Mike sonnés jusqu'au repos long, et le familier laissé seul sur place. |
 | [[Séance 2026-11-16 — Saint Selina, la crypte et les anges gardiens]] | 2026-11-16 | Les Hazebreakers remontent la Drann River en Water Walk, escaladent la falaise de Saint Selina's Monastery et infiltrent la chapelle puis la crypte ; deux anges gardiens les interpellent, le Mind Sliver porte mais le Banishment échoue et l'initiative est renvoyée à la séance suivante. |
 | [[Séance 2026-11-02 — Le duel caspien et le plan contre le Falling Fire]] | 2026-11-02 | Dans les rues de Drakkenheim, Gardakonne remporte un duel caspien contre Jupiter Jones en tuant un troll de glace, puis le groupe rentre à la Garrison, passe au niveau 12 et part en reconnaissance vers Saint Selina's Monastery. |
 | [[Séance 2026-10-19 — Spectres et apprentis contaminés]] | 2026-10-19 | Dans l'Inscrutable Tower, les Hazebreakers éliminent des spectres et affrontent des apprentis contaminés, avant de revenir dans les rues de Drakkenheim en direction de la Garrison. |
@@ -139,7 +141,6 @@ date_maj: 2026-11-16
 | [[Séance 2026-09-22 — Le Nexus du Director's Office]] | 2026-09-22 | Au-dessus du Director's Office, les Hazebreakers découvrent le Nexus ; sa réactivation ouvre des portails d'où surgissent des monstres. |
 | [[Séance 2026-09-07 — Entrée et lobby de l'Inscrutable Tower]] | 2026-09-07 | Les Hazebreakers affrontent les monstruosités à l'entrée de l'Inscrutable Tower, puis vainquent ses gardiens dans le lobby. |
 | [[Séance 2026-08-31 — Enfants morts et pourparlers de l'Académie]] | 2026-08-31 | Après la mort de trois enfants tués par des créatures à têtes de requin, la tension monte entre les Hazebreakers et Salazar au sujet du risque pris pour les sauver. |
-| [[Séance 2026-08-24 — Le pacte et les cellules de la Garrison]] | 2026-08-24 | Dans un rêve, le patron warlock de Mike propose une voie alternative au One Who Laughs Last ; la discussion porte sur le Bienveillantisme. |
 
 ---
 

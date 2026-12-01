@@ -5,7 +5,7 @@ tags:
   - objet
 type_objet: parchemin
 detenteur: "[[Les Hazebreakers]]"
-status: en possession
+status: utilisé
 ---
 # Scroll of Teleport
 
