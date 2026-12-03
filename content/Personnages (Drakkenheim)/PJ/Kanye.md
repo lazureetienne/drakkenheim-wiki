@@ -14,6 +14,8 @@ aliases:
 ---
 # Kanye de l'Ouest
 
+![[Images/kanye.png]]
+
 Joué par **[[Alex]]** — le journal emploie parfois le nom du joueur à la place du personnage.
 
 Nom complet : **Kanye de l'Ouest** — c'est bien lui le fameux **« Monsieur de l'Ouest »** (knowledge de sorts « infini »).

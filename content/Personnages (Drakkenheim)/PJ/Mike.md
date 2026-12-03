@@ -14,6 +14,8 @@ aliases:
 ---
 # Mike Rizzowski
 
+![[Images/mike rizzowski.png]]
+
 Nom complet : **Mike Rizzowski** (dit **Mike**).
 
 > [!quote] Surnom

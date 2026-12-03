@@ -15,6 +15,8 @@ aliases:
 ---
 # Garda Von Konne
 
+![[Images/garda.png]]
+
 Nom complet : **Garda Von Konne** (dite **Gardakonne** / **Garda**) — **femme** (seule PJ féminine du groupe).
 **Nièce** d'[[Olum]] (révélation dans les [[Shadow Lands]], voir [[Séance 2026-05-11 — Shadow Lands]]) : sa **mère** est **Yasmina Arzum**, la sœur d'Olum — elle a eu cette liaison avec un humain de la **famille Konne** qui a causé la disgrâce des Arzum (voir [[Olum]]). **1/4 orc** (demi-orc selon les règles de la 5e édition).
 

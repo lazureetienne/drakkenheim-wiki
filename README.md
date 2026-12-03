@@ -26,7 +26,7 @@ La principale adaptation concerne l'extension communautaire **Dataview**. Dans O
 Le script effectue aussi des adaptations liées à l'organisation du coffre :
 
 - Il sélectionne les notes partagées selon leur propriété `campagnes`, prépare une page d'index pour les joueurs et réécrit les liens `[[Joueurs]]` vers son emplacement publié.
-- Il copie les images référencées par les notes et signale les images introuvables.
+- Il copie les images référencées par les notes et signale les images introuvables. Les portraits de personnages sont centralisés avec les autres images : leur dossier du coffre n'est pas ajouté à l'explorateur du site.
 - Il vérifie les liens internes vers des notes non publiées ou introuvables et les répertorie dans un rapport.
 
 Ces transformations sont effectuées dans la copie destinée au site, pas dans les notes du coffre. Les autres extensions utilisées pour travailler dans Obsidian ne sont pas nécessairement exécutées ou reproduites sur le site.

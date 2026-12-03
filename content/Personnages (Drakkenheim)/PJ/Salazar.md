@@ -10,10 +10,13 @@ faction: Amethyst Academy
 status: vivant
 aliases:
   - Kevin
+  - Salazar Hornraven
 ---
-# Salazar
+# Salazar Hornraven
 
-Connu aussi sous l'alias **Kevin** (voir [[Séance 2026-01-08 — Attaque des Queensmen]]).
+![[Images/salazar.png]]
+
+**Salazar Hornraven**, connu aussi sous l'alias **Kevin** (voir [[Séance 2026-01-08 — Attaque des Queensmen]]).
 Joué par **[[Xav]]** — le journal emploie parfois le nom du joueur à la place du personnage.
 
 ## Profil

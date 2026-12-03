@@ -16,6 +16,8 @@ aliases:
 ---
 # Olum Arzum
 
+![[Images/olum arzum.png]]
+
 Nom complet : **Olum Arzum** (dit **Olum**) — **demi-orc**, âgé de **41 ans**.
 **Oncle** de [[Gardakonne]] (révélation dans les [[Shadow Lands]]) : sa **sœur** **Yasmina**, une demi-orc, est la **mère** de Gardakonne.
 
