@@ -6,14 +6,14 @@ tags:
 aliases:
   - Campagne Drakkenheim
   - Drakkenheim (campagne)
-date_maj: 2026-11-30
+date_maj: 2026-12-14
 ---
 # 🎲 Campagne Drakkenheim
 
 > [!info] À propos
 > Notes de **joueur** pour la campagne *Dungeons & Dragons* située à **Drakkenheim**.
 > Groupe : **[[Les Hazebreakers]]**.
-> Dernière séance consignée : **30/11/2026**.
+> Dernière séance consignée : **14/12/2026**.
 > Notes brutes d'origine (import OneNote) : Journal brut (OneNote).
 
 > [!warning] Conventions
@@ -57,7 +57,8 @@ date_maj: 2026-11-30
 - **Nexus réactivé (02/11/2026)** : la mission dans l'[[Inscrutable Tower]] est accomplie ; le groupe passe **niveau 12**. Un Archmage muni de l'[[Inscrutable Staff]] pourrait restaurer la tour et son téléporteur, et l'Académie envisage une **base au cœur de la ville**, avec une culture d'[[Eldritch Lily|Eldritch Lilies]] près de [[Queen's Park Garden]]. L'Académie pousse à affaiblir le **Falling Fire** ; le groupe part en reconnaissance vers [[Saint Selina's Monastery]] par la **rivière**, pas par une porte — une frappe contre [[Lucretia Mathias]] étant envisagée ; **rien ne s'est finalement produit à [[Temple Gate]]** (voir [[Séance 2026-11-02 — Le duel caspien et le plan contre le Falling Fire]]).
 - **Infiltration du monastère (16/11/2026)** : le groupe remonte la **Drann River** en *Water Walk* jusqu'à **[[Saint Selina's Monastery]]** ; le **[[Chancellor's Crest]]** repousse le dragon de bronze de la tour. Après l'escalade de la falaise et l'entrée par le vitrail brisé, les Hazebreakers trouvent **7 chips et 3 fragments de [[Delirium|délirium]]** dans la forge, puis parlementent avec deux **anges gardiens** de la crypte, dont **[[Sainte Lana]]**. Le ***Mind Sliver*** de [[Mike]] fonctionne mais le ***Banishment*** de [[Kanye]] échoue : l'ange dégaine son arme et l'**initiative est renvoyée à la prochaine séance** ([[Séance 2026-11-16 — Saint Selina, la crypte et les anges gardiens]]).
 - **Chute des anges et casque de Saint Virtuvio (23/11/2026)** : les deux anges sont **bannis de ce plan, retournés à la lumière** (l'ange hostile décapité par [[Olum]], et [[Sainte Lana]]). Dans la crypte, le groupe trouve le **[[Helm of St Virtuvio]]**, que [[Kanye]] s'attune après avoir cédé son [[Chancellor's Crest]] à [[Mike]] (qui donne son *Periapt of Wound Closure* à [[Olum]]) ; il pille le **délirium doré** mais **renonce à ouvrir le sarcophage**. Le [[Scroll of Teleport]] de [[Salazar]] ramène trois membres à la Garrison ; [[Olum]] et [[Mike]] sont **incapacités jusqu'au repos long** (prévu avant la prochaine séance) et le familier **Hawk Tuah** reste seul dans la crypte. [[The Whispered Promise]] parle à Olum via sa hache ([[Séance 2026-11-23 — La chute des anges et le casque de Saint Virtuvio]]).
-- **Lys du Royal Grotto (30/11/2026)** : à la Garrison, le groupe teste le délirium doré ([[Mike]] en déduit que des âmes y sont piégées), envoie trois fragments à son patron, vend le cristal et le shard dorés à l'[[Amethyst Academy]] (300 po chacun) et prépare un jardin d'[[Eldritch Lily|eldritch lilies]] à l'[[Inscrutable Tower]]. Au [[Queen's Park Garden]], six handmaidens charment trois PJ ; [[Olum]] acquiert ***Electric Discharge*** puis ***Otherworldly Resistance***, [[Mike]] ***Amorphous Form***, et un arbre animé est abattu. Le groupe rapporte des lilies et du butin du **Royal Grotto** (quatre robes, collier d'émeraude destiné à [[Lenore von Kessel]]) ; une chimère inédite (gnoll, ratling, harpie) interrompt la fin de séance ([[Séance 2026-11-30 — Les lys du Royal Grotto]]).
+- **Lys du Royal Grotto (30/11/2026)** : à la Garrison, le groupe teste le délirium doré ([[Mike]] en déduit que des âmes y sont piégées), envoie trois fragments à son patron, vend le cristal et le shard dorés à l'[[Amethyst Academy]] (300 po chacun) et prépare un jardin d'[[Eldritch Lily|eldritch lilies]] à l'[[Inscrutable Tower]]. Au [[Queen's Park Garden]], six handmaidens charment trois PJ ; [[Olum]] acquiert ***Electric Discharge*** puis ***Otherworldly Resistance***, [[Mike]] ***Amorphous Form***, et un arbre animé est abattu. Le groupe rapporte des lilies et du butin du **Royal Grotto** (quatre robes, collier d'émeraude destiné aux [[Hooded Lanterns]]) ; une chimère inédite (gnoll, rat, harpie) interrompt la fin de séance ([[Séance 2026-11-30 — Les lys du Royal Grotto]]).
+- **Chimère cacophonique du Royal Grotto (14/12/2026)** : au Royal Grotto ([[Queen's Park Garden]]), les Hazebreakers vainquent la chimère cacophonique qui cherchait « la reine » ; [[Mike]] l'achève et [[Gardakonne]] prélève une tête de gnoll comme trophée. L'examen du corps montre des cicatrices et des raccords anormaux, sans origine claire. Après un court repos, les tentacules liés à la [[Promised Greataxe]] d'[[Olum]] semblent s'enrouler davantage autour de son bras. La sortie du parc est difficile : [[Mike]] repère les tours depuis les airs, puis [[Kanye]] et [[Mike]] gagnent de la contamination lors de la traversée ; la voix de [[Kanye]] prend un timbre chantant. Le groupe rejoint les abords de l'[[Inscrutable Tower]] ([[Séance 2026-12-14 — La chimère cacophonique du Royal Grotto]]).
 
 ---
 
@@ -134,6 +135,7 @@ date_maj: 2026-11-30
 ### Dernières séances
 | Fichier | Date | Résumé |
 | --- | --- | --- |
+| [[Séance 2026-12-14 — La chimère cacophonique du Royal Grotto]] | 2026-12-14 | Reprise au Royal Grotto (Queen's Park Garden) : les Hazebreakers affrontent une chimère cacophonique qui cherchait la reine. Mike achève la créature, Gardakonne prélève une tête de gnoll, et le corps cousu de cicatrices laisse son origine incertaine. Après un court repos, les tentacules de la hache d'Olum s'enroulent davantage autour de son bras. La sortie du parc est difficile : Mike repère les tours depuis les airs, Kanye atteint 4 niveaux de contamination et gagne une mutation qui fait chanter sa voix. Le groupe rejoint finalement les abords de l'Inscrutable Tower. |
 | [[Séance 2026-11-30 — Les lys du Royal Grotto]] | 2026-11-30 | Reprise à la Garrison après le repos long : le groupe teste le délirium doré (Mike en déduit la présence d'âmes), vend le cristal et le shard à l'Académie et prépare un jardin de lys à l'Inscrutable Tower. Au Queen's Park Garden, six handmaidens charment trois PJ, Olum et Mike subissent des mutations, un arbre animé est abattu, puis le groupe pille le Royal Grotto (lilies, robes, collier d'émeraude) avant d'être interrompu par une chimère inédite. |
 | [[Séance 2026-11-23 — La chute des anges et le casque de Saint Virtuvio]] | 2026-11-23 | Reprise de l'initiative devant la crypte de Saint Selina où les Hazebreakers bannissent deux anges (retournés à la lumière) : l'ange hostile, décapité par Olum, et Sainte Lana, l'ange amical venue se joindre au combat. Ils découvrent le délirium doré et le casque de Saint Virtuvio, que Kanye s'attune après avoir cédé son Chancellor's Crest à Mike ; ils renoncent à ouvrir le sarcophage, puis se téléportent vers la Garrison — Olum et Mike sonnés jusqu'au repos long, et le familier laissé seul sur place. |
 | [[Séance 2026-11-16 — Saint Selina, la crypte et les anges gardiens]] | 2026-11-16 | Les Hazebreakers remontent la Drann River en Water Walk, escaladent la falaise de Saint Selina's Monastery et infiltrent la chapelle puis la crypte ; deux anges gardiens les interpellent, le Mind Sliver porte mais le Banishment échoue et l'initiative est renvoyée à la séance suivante. |
@@ -141,7 +143,6 @@ date_maj: 2026-11-30
 | [[Séance 2026-10-19 — Spectres et apprentis contaminés]] | 2026-10-19 | Dans l'Inscrutable Tower, les Hazebreakers éliminent des spectres et affrontent des apprentis contaminés, avant de revenir dans les rues de Drakkenheim en direction de la Garrison. |
 | [[Séance 2026-10-15 — Les créatures ressortent du portail]] | 2026-10-15 | Le combat au Nexus se conclut ; après un repos court, les Hazebreakers traversent le gouffre de l'Inscrutable Tower et subissent une anomalie arcanique. |
 | [[Séance 2026-09-22 — Le Nexus du Director's Office]] | 2026-09-22 | Au-dessus du Director's Office, les Hazebreakers découvrent le Nexus ; sa réactivation ouvre des portails d'où surgissent des monstres. |
-| [[Séance 2026-09-07 — Entrée et lobby de l'Inscrutable Tower]] | 2026-09-07 | Les Hazebreakers affrontent les monstruosités à l'entrée de l'Inscrutable Tower, puis vainquent ses gardiens dans le lobby. |
 
 ---
 

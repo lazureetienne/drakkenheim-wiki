@@ -9,7 +9,7 @@ aliases:
 ---
 # 📖 Séances
 
-Résumés séance par séance, du **24/03 (2025)** au **30/11/2026**.
+Résumés séance par séance, du **24/03 (2025)** au **14/12/2026**.
 Les séances se déroulaient de façon quasi hebdomadaire ; le journal utilise le format `JJ/MM`.
 
 | Fichier | Date | Résumé |
@@ -77,6 +77,7 @@ Les séances se déroulaient de façon quasi hebdomadaire ; le journal utilise l
 | [[Séance 2026-11-16 — Saint Selina, la crypte et les anges gardiens]] | 2026-11-16 | Les Hazebreakers remontent la Drann River en Water Walk, escaladent la falaise de Saint Selina's Monastery et infiltrent la chapelle puis la crypte ; deux anges gardiens les interpellent, le Mind Sliver porte mais le Banishment échoue et l'initiative est renvoyée à la séance suivante. |
 | [[Séance 2026-11-23 — La chute des anges et le casque de Saint Virtuvio]] | 2026-11-23 | Reprise de l'initiative devant la crypte de Saint Selina où les Hazebreakers bannissent deux anges (retournés à la lumière) : l'ange hostile, décapité par Olum, et Sainte Lana, l'ange amical venue se joindre au combat. Ils découvrent le délirium doré et le casque de Saint Virtuvio, que Kanye s'attune après avoir cédé son Chancellor's Crest à Mike ; ils renoncent à ouvrir le sarcophage, puis se téléportent vers la Garrison — Olum et Mike sonnés jusqu'au repos long, et le familier laissé seul sur place. |
 | [[Séance 2026-11-30 — Les lys du Royal Grotto]] | 2026-11-30 | Reprise à la Garrison après le repos long : le groupe teste le délirium doré (Mike en déduit la présence d'âmes), vend le cristal et le shard à l'Académie et prépare un jardin de lys à l'Inscrutable Tower. Au Queen's Park Garden, six handmaidens charment trois PJ, Olum et Mike subissent des mutations, un arbre animé est abattu, puis le groupe pille le Royal Grotto (lilies, robes, collier d'émeraude) avant d'être interrompu par une chimère inédite. |
+| [[Séance 2026-12-14 — La chimère cacophonique du Royal Grotto]] | 2026-12-14 | Reprise au Royal Grotto (Queen's Park Garden) : les Hazebreakers affrontent une chimère cacophonique qui cherchait la reine. Mike achève la créature, Gardakonne prélève une tête de gnoll, et le corps cousu de cicatrices laisse son origine incertaine. Après un court repos, les tentacules de la hache d'Olum s'enroulent davantage autour de son bras. La sortie du parc est difficile : Mike repère les tours depuis les airs, Kanye atteint 4 niveaux de contamination et gagne une mutation qui fait chanter sa voix. Le groupe rejoint finalement les abords de l'Inscrutable Tower. |
 
 ## Séances individuelles
 
@@ -143,3 +144,4 @@ Les séances se déroulaient de façon quasi hebdomadaire ; le journal utilise l
 - [[Séance 2026-11-16 — Saint Selina, la crypte et les anges gardiens]]
 - [[Séance 2026-11-23 — La chute des anges et le casque de Saint Virtuvio]]
 - [[Séance 2026-11-30 — Les lys du Royal Grotto]]
+- [[Séance 2026-12-14 — La chimère cacophonique du Royal Grotto]]
